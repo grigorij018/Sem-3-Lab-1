@@ -1,0 +1,13 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "C/C++ Runner: Debug Session",
+      "type": "lldb",
+      "request": "launch",
+      "args": [],
+      "cwd": "/Users/grigorijnikitin/Desktop/labs infa/3 sem/lab 1",
+      "program": "/Users/grigorijnikitin/Desktop/labs infa/3 sem/lab 1/build/Debug/outDebug"
+    }
+  ]
+}

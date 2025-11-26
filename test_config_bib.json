@@ -1,0 +1,80 @@
+{
+    "test_cases": {
+      "cardinal_tests": [
+        {
+          "name": "finite_cardinal_operations",
+          "values": [0, 5, 10],
+          "operations": ["addition", "equality"],
+          "expected_results": [
+            {"operation": "0 + 5", "result": 5},
+            {"operation": "5 + 10", "result": 15},
+            {"operation": "0 == 0", "result": true},
+            {"operation": "5 == 5", "result": true},
+            {"operation": "5 == 10", "result": false}
+          ]
+        },
+        {
+          "name": "infinite_cardinal_operations",
+          "operations": ["infinite_addition", "infinite_equality"],
+          "expected_results": [
+            {"operation": "inf + 5", "result": "infinite"},
+            {"operation": "inf + inf", "result": "infinite"},
+            {"operation": "inf == inf", "result": true},
+            {"operation": "inf == 5", "result": false}
+          ]
+        }
+      ],
+      
+      "generator_tests": [
+        {
+          "name": "fibonacci_generator",
+          "type": "int",
+          "initial_sequence": [0, 1],
+          "generation_rule": "fibonacci",
+          "expected_elements": [0, 1, 1, 2, 3, 5, 8, 13, 21, 34],
+          "iterations": 10
+        },
+        {
+          "name": "square_generator", 
+          "type": "int",
+          "initial_sequence": [],
+          "generation_rule": "square",
+          "expected_elements": [0, 1, 4, 9, 16, 25, 36, 49, 64, 81],
+          "iterations": 10
+        },
+        {
+          "name": "constant_generator",
+          "type": "int", 
+          "initial_sequence": [],
+          "generation_rule": "constant",
+          "expected_elements": [42, 42, 42, 42, 42],
+          "iterations": 5
+        }
+      ],
+      
+      "lazy_sequence_tests": [
+        {
+          "name": "finite_lazy_sequence",
+          "type": "int",
+          "initial_data": [1, 2, 3, 4, 5],
+          "operations": ["get", "subsequence", "append", "prepend"],
+          "expected_results": [
+            {"operation": "get_first", "result": 1},
+            {"operation": "get_last", "result": 5},
+            {"operation": "get_2", "result": 3},
+            {"operation": "subsequence_1_3", "result": [2, 3, 4]},
+            {"operation": "length", "result": 5}
+          ]
+        },
+        {
+          "name": "infinite_lazy_sequence",
+          "type": "int", 
+          "generation_rule": "fibonacci",
+          "initial_sequence": [0, 1],
+          "operations": ["materialization", "lazy_loading"],
+          "expected_materialized_count": 10,
+          "test_elements": [0, 1, 1, 2, 3, 5, 8, 13, 21, 34]
+        }
+      ]
+    }
+  }

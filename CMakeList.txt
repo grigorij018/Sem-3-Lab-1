@@ -1,0 +1,19 @@
+cmake_minimum_required(VERSION 3.10)
+project(LazySequenceProject)
+
+set(CMAKE_CXX_STANDARD 17)
+set(CMAKE_CXX_STANDARD_REQUIRED ON)
+
+# Исходные файлы
+set(SOURCES
+    main.cpp
+)
+
+# Включаемые директории
+include_directories(
+    Core
+    Sequences
+    Exceptions
+)
+
+add_executable(LazySequenceProject ${SOURCES})

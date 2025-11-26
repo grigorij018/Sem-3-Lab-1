@@ -1,0 +1,64 @@
+# Конфигурационный файл тестов
+
+[FrequencyTests]
+TestName: "Простой тест частоты подстрок"
+InputData: "ababab"
+SubstringLength: 2
+MaxElements: 100
+ExpectedFrequency: "ab" = 3
+ExpectedFrequency: "ba" = 2
+EndTest: ""
+
+[StatisticsTests]
+TestName: "Базовый тест статистики"
+InputData: [1, 2, 3, 4, 5]
+MaxElements: 100
+ExpectedCount: 5
+ExpectedSum: 15
+ExpectedMean: 3.0
+ExpectedMin: 1
+ExpectedMax: 5
+EndTest: ""
+
+[SearchTests]
+TestName: "Поиск значения в числах"
+DataType: "int"
+SearchType: "value"
+InputData: [1, 2, 3, 2, 4, 2, 5]
+SearchTarget: 2
+CaseSensitive: true
+MaxElements: 100
+ExpectedPositions: [1, 3, 5]
+ExpectedOccurrences: 3
+EndTest: ""
+
+[FrequencyTests]
+TestName: "Простой тест частоты подстрок"
+InputData: ""
+SubstringLength: 2
+MaxElements: 100
+ExpectedFrequency: 
+EndTest: ""
+
+[StatisticsTests]
+TestName: "Базовый тест статистики"
+InputData: []
+MaxElements: 100
+ExpectedCount: 0
+ExpectedSum: 0
+ExpectedMean: 0
+ExpectedMin: 0
+ExpectedMax: 0
+EndTest: ""
+
+[SearchTests]
+TestName: "Поиск значения в числах"
+DataType: "int"
+SearchType: "value"
+InputData: []
+SearchTarget: 2
+CaseSensitive: true
+MaxElements: 100
+ExpectedPositions: 
+ExpectedOccurrences: 0
+EndTest: ""
